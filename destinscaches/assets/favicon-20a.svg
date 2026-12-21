@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024" role="img" aria-labelledby="dc-title dc-desc">
+  <title id="dc-title">Destins Cachés — Gazete Trami (20-A)</title>
+  <desc id="dc-desc">Matte charcoal emblem with a 5x5 French press halftone dot matrix forming a sculptural D silhouette and a single crimson hidden core dot.</desc>
+  <rect width="512" height="512" fill="#0D0C0B"/>
+  <circle cx="116" cy="116" r="26" fill="#EFE7D8"/>
+  <circle cx="186" cy="116" r="26" fill="#EFE7D8"/>
+  <circle cx="256" cy="116" r="24" fill="#EFE7D8"/>
+  <circle cx="326" cy="116" r="16" fill="#8C8173"/>
+  <circle cx="116" cy="186" r="26" fill="#EFE7D8"/>
+  <circle cx="186" cy="186" r="10" fill="#4D4740"/>
+  <circle cx="256" cy="186" r="14" fill="#8C8173"/>
+  <circle cx="326" cy="186" r="24" fill="#EFE7D8"/>
+  <circle cx="396" cy="186" r="22" fill="#EFE7D8"/>
+  <circle cx="116" cy="256" r="26" fill="#EFE7D8"/>
+  <circle cx="186" cy="256" r="10" fill="#4D4740"/>
+  <circle cx="256" cy="256" r="20" fill="#C61E26"/>
+  <circle cx="326" cy="256" r="14" fill="#8C8173"/>
+  <circle cx="396" cy="256" r="26" fill="#EFE7D8"/>
+  <circle cx="116" cy="326" r="26" fill="#EFE7D8"/>
+  <circle cx="186" cy="326" r="10" fill="#4D4740"/>
+  <circle cx="256" cy="326" r="14" fill="#8C8173"/>
+  <circle cx="326" cy="326" r="24" fill="#EFE7D8"/>
+  <circle cx="396" cy="326" r="22" fill="#EFE7D8"/>
+  <circle cx="116" cy="396" r="26" fill="#EFE7D8"/>
+  <circle cx="186" cy="396" r="26" fill="#EFE7D8"/>
+  <circle cx="256" cy="396" r="24" fill="#EFE7D8"/>
+  <circle cx="326" cy="396" r="16" fill="#8C8173"/>
+</svg>

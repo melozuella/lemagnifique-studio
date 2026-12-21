@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Destins Cachés — Documentaires d’archives · Chanson française</title>
+  <meta name="description" content="Documentaires d’archives consacrés aux histoires vraies et méconnues de la chanson française. INA, RTS, presse d’époque et voix originales — sans rumeurs ni sensationnalisme." />
+  <meta property="og:title" content="Destins Cachés — Archives & Documentaires" />
+  <meta property="og:description" content="Derrière chaque chanson culte, une décision qu’on a oubliée." />
+  <meta property="og:image" content="https://lemagnifique.studio/destinscaches/assets/hero-kulis.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon-20a.svg" />
+  <link rel="alternate" type="application/atom+xml" title="Destins Cachés — Flux YouTube RSS" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCmTvxlHy9bHdKs8RKVGSavQ" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand">
+        <img src="./assets/logo-20a.svg" alt="Destins Cachés" width="30" height="30" />
+        <span class="brand-word">DESTINS <span>CACHÉS</span></span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="#dossiers">Dossiers</a>
+        <a href="#podcast">Podcast</a>
+        <a href="#proposer">Proposer</a>
+        <a href="https://www.youtube.com/@DestinsCachesDocs?sub_confirmation=1" target="_blank" rel="noopener" class="nav-yt">S’abonner</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="wrap hero-content">
+        <div>
+          <h1 class="serif">Ce que les archives <em>n’ont jamais oublié.</em></h1>
+        </div>
+        <div class="hero-right">
+          <p class="hero-lead">Documentaires d’archives consacrés aux histoires vraies et méconnues de la chanson française — reconstituées à partir de la télévision, de la presse d’époque et de la voix même des artistes.</p>
+          <div class="hero-actions">
+            <a href="#dossiers" class="btn-play"><span class="rec-dot"></span>Explorer les dossiers</a>
+            <a href="#podcast" class="btn-quiet">Écouter le podcast</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap hero-rail mono">
+        <div class="rail-items">
+          <span>DERNIER DOSSIER : <strong id="heroLatest">CHARGEMENT…</strong></span>
+          <span>FLUX LIVE : <strong>YOUTUBE RSS</strong></span>
+        </div>
+        <a href="https://www.youtube.com/feeds/videos.xml?channel_id=UCmTvxlHy9bHdKs8RKVGSavQ" target="_blank" rel="noopener" class="rail-rss">RSS · ATOM</a>
+      </div>
+    </section>
+
+    <section class="dossiers" id="dossiers">
+      <div class="wrap">
+        <h2 class="serif sec-title">
+          Les Dossiers
+          <span class="mono" id="dossierCount">SYNCHRONISÉ VIA YOUTUBE RSS</span>
+        </h2>
+
+        <div class="stage-grid">
+          <div class="dossier-list" id="dossierList" role="listbox" aria-label="Liste des documentaires">
+            <div class="loading-state mono">Chargement du flux d’archives…</div>
+          </div>
+
+          <div class="monitor">
+            <div class="screen-frame" id="screenFrame">
+              <img id="monImg" src="./assets/hero-kulis.jpg" alt="Aperçu du documentaire sélectionné" />
+              <button type="button" class="play-overlay" id="playInlineBtn" aria-label="Lire la vidéo ici">
+                <span class="play-pill mono"><span class="rec-dot"></span>LIRE LE FILM</span>
+              </button>
+            </div>
+            <div class="screen-caption">
+              <div class="sc-meta mono" id="monMeta">
+                <span>PUBLICATION : <strong>—</strong></span>
+                <span>SOURCE : <strong>YOUTUBE LIVE</strong></span>
+              </div>
+              <p class="sc-desc" id="monDesc">Sélectionnez un dossier dans la liste pour afficher son aperçu et le visionner directement.</p>
+              <div class="sc-links">
+                <a id="monWatch" href="https://www.youtube.com/@DestinsCachesDocs/videos" target="_blank" rel="noopener">Ouvrir sur YouTube →</a>
+                <a href="https://www.youtube.com/playlist?list=PLeL4mULZs6eo" target="_blank" rel="noopener">Série officielle</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collections" id="podcast">
+      <div class="wrap">
+        <div class="col-grid">
+          <div class="podcast-box">
+            <div class="sleeve">
+              <img src="./assets/podcast-cover.jpg" alt="Destins Cachés — Le Podcast" loading="lazy" />
+            </div>
+            <div class="col-text">
+              <h2 class="serif">Le Podcast</h2>
+              <p>Écoutez chaque enquête en version audio intégrale sur YouTube Music — synchronisé automatiquement avec chaque nouvel épisode.</p>
+              <ul class="pod-list" id="podcastList"></ul>
+              <div class="pod-actions">
+                <a href="https://www.youtube.com/@DestinsCachesDocs/podcasts" target="_blank" rel="noopener" class="col-link">YouTube Music →</a>
+                <a href="https://www.youtube.com/feeds/videos.xml?playlist_id=PLeL4mULZs6eo" target="_blank" rel="noopener" class="col-link col-link-muted">Flux RSS Podcast</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cycle-box">
+            <div class="cycle-img">
+              <img src="./assets/cycle-cover.jpg" alt="Michel Berger, France Gall & Véronique Sanson — Destins croisés" loading="lazy" />
+            </div>
+            <div class="col-text">
+              <h2 class="serif">Destins croisés</h2>
+              <p>Le cycle Michel Berger, France Gall &amp; Véronique Sanson (1972–1994), de la rupture de 1973 à la scène de Bercy.</p>
+              <div class="cycle-eps mono" id="cycleMeta">2 ÉPISODES LIÉS</div>
+              <a href="https://www.youtube.com/playlist?list=PLGkScr2qFnWo" target="_blank" rel="noopener" class="col-link">Ouvrir le cycle →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="linen-sheet" id="proposer">
+      <div class="wrap linen-grid">
+        <div>
+          <h2 class="serif">Pas de rumeurs. <em>Uniquement les faits.</em></h2>
+          <p class="linen-copy">Chaque documentaire repose sur un travail de recoupement en archives : entretiens télévisés d’époque, presse écrite et enregistrements originaux. La parole des artistes reste toujours distincte du récit.</p>
+          <div class="sources-list">
+            <div class="s-item"><strong>Télévision publique</strong><span>INA · RTS · Antenne 2</span></div>
+            <div class="s-item"><strong>Presse &amp; témoignages</strong><span>Paris Match · Salut les Copains · Rock &amp; Folk</span></div>
+            <div class="s-item"><strong>Restauration &amp; montage</strong><span>4K · Archives originales</span></div>
+          </div>
+        </div>
+
+        <form class="proposal-form" id="proposalForm">
+          <h3 class="serif">Proposer une histoire</h3>
+          <div class="f-group">
+            <label for="fArtist">Artiste ou chanson</label>
+            <input id="fArtist" name="artist" type="text" required placeholder="Dalida, Coluche, Niagara, Téléphone…" />
+          </div>
+          <div class="f-group">
+            <label for="fLead">Votre piste, souvenir ou source d’archive</label>
+            <textarea id="fLead" name="lead" required placeholder="Un entretien oublié, une date précise, un enregistrement…"></textarea>
+          </div>
+          <div class="f-group">
+            <label for="fEmail">E-mail (optionnel)</label>
+            <input id="fEmail" name="email" type="email" placeholder="vous@exemple.fr" />
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">Préparer l’envoi</button>
+          <p class="form-note" id="formNote">Ouvre votre messagerie avec votre piste pré-remplie, ou laissez un commentaire sous le dernier épisode YouTube.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <span class="mono">DESTINS CACHÉS · @DestinsCachesDocs</span>
+      <span>Une production <a href="https://lemagnifique.studio">Le Magnifique Studio</a></span>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
