@@ -121,7 +121,7 @@
       const email = document.getElementById('fEmail').value.trim();
       const subject = encodeURIComponent(`[Destins Cachés] Proposition : ${artist}`);
       const body = encodeURIComponent(`Artiste / Chanson : ${artist}\n\nPiste / Sources :\n${lead}\n\nContact : ${email || 'Non renseigné'}`);
-      window.location.href = `mailto:contact@lemagnifique.studio?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:info@lemagnifique.studio?subject=${subject}&body=${body}`;
       document.getElementById('submitBtn').textContent = 'Messagerie ouverte ✓';
     });
   }
