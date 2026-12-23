@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:07:17Z",
+  "updated_at": "2026-12-23T22:35:15Z",
   "channel_id": "UCmTvxlHy9bHdKs8RKVGSavQ",
   "handle": "@DestinsCachesDocs",
   "rss": {
@@ -43,6 +43,15 @@
       "url": "https://www.youtube.com/watch?v=0On-sPeT4WM",
       "thumb_max": "https://i.ytimg.com/vi/0On-sPeT4WM/maxresdefault.jpg",
       "thumb_hq": "https://i.ytimg.com/vi/0On-sPeT4WM/hqdefault.jpg"
+    },
+    {
+      "id": "Gcu66zIaPuA",
+      "title": "Michel Fugain quitte le Big Bazar en 1976. Que devient la troupe ?",
+      "published": "2026-12-23",
+      "summary": "En 1972, Michel Fugain fonde le Big Bazar. Chaque soir, il touche le même cachet qu’un technicien. Au printemps 1976, la troupe remplit encore l’Olympia. En septembre, Michel Fugain s’en va. Pourquoi partir en plein…",
+      "url": "https://www.youtube.com/watch?v=Gcu66zIaPuA",
+      "thumb_max": "https://i.ytimg.com/vi/Gcu66zIaPuA/maxresdefault.jpg",
+      "thumb_hq": "https://i.ytimg.com/vi/Gcu66zIaPuA/hqdefault.jpg"
     }
   ],
   "cycle": [
@@ -66,6 +75,15 @@
     }
   ],
   "channel": [
+    {
+      "id": "Gcu66zIaPuA",
+      "title": "Michel Fugain quitte le Big Bazar en 1976. Que devient la troupe ?",
+      "published": "2026-12-23",
+      "summary": "En 1972, Michel Fugain fonde le Big Bazar. Chaque soir, il touche le même cachet qu’un technicien. Au printemps 1976, la troupe remplit encore l’Olympia. En septembre, Michel Fugain s’en va. Pourquoi partir en plein…",
+      "url": "https://www.youtube.com/watch?v=Gcu66zIaPuA",
+      "thumb_max": "https://i.ytimg.com/vi/Gcu66zIaPuA/maxresdefault.jpg",
+      "thumb_hq": "https://i.ytimg.com/vi/Gcu66zIaPuA/hqdefault.jpg"
+    },
     {
       "id": "dxvRv1VLvYA",
       "title": "Véronique Sanson et Michel Berger : pourquoi ne se sont-ils parlé qu’en chansons ?",
