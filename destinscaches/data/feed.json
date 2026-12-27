@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:40:52Z",
+  "updated_at": "2026-12-27T21:01:22Z",
   "channel_id": "UCmTvxlHy9bHdKs8RKVGSavQ",
   "handle": "@DestinsCachesDocs",
   "rss": {
@@ -8,6 +8,24 @@
     "channel": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmTvxlHy9bHdKs8RKVGSavQ"
   },
   "dossiers": [
+    {
+      "id": "SuR3dgcw4Ig",
+      "title": "En 1976, Les Charlots quittent leur producteur. Que sont devenus les 5 ?",
+      "published": "2026-12-27",
+      "summary": "En cinq ans, Les Charlots ont vendu plus de 31 millions de billets de cinéma en France. Puis, en 1976, ils quittent leur producteur Christian Fechner. Que s’est-il vraiment passé dans ce bureau, et que sont devenus…",
+      "url": "https://www.youtube.com/watch?v=SuR3dgcw4Ig",
+      "thumb_max": "https://i.ytimg.com/vi/SuR3dgcw4Ig/maxresdefault.jpg",
+      "thumb_hq": "https://i.ytimg.com/vi/SuR3dgcw4Ig/hqdefault.jpg"
+    },
+    {
+      "id": "Gcu66zIaPuA",
+      "title": "Michel Fugain quitte le Big Bazar en 1976. Que devient la troupe ?",
+      "published": "2026-12-23",
+      "summary": "En 1972, Michel Fugain fonde le Big Bazar. Chaque soir, il touche le même cachet qu’un technicien. Au printemps 1976, la troupe remplit encore l’Olympia. En septembre, Michel Fugain s’en va. Pourquoi partir en plein…",
+      "url": "https://www.youtube.com/watch?v=Gcu66zIaPuA",
+      "thumb_max": "https://i.ytimg.com/vi/Gcu66zIaPuA/maxresdefault.jpg",
+      "thumb_hq": "https://i.ytimg.com/vi/Gcu66zIaPuA/hqdefault.jpg"
+    },
     {
       "id": "dxvRv1VLvYA",
       "title": "Véronique Sanson et Michel Berger : pourquoi ne se sont-ils parlé qu’en chansons ?",
@@ -43,15 +61,6 @@
       "url": "https://www.youtube.com/watch?v=0On-sPeT4WM",
       "thumb_max": "https://i.ytimg.com/vi/0On-sPeT4WM/maxresdefault.jpg",
       "thumb_hq": "https://i.ytimg.com/vi/0On-sPeT4WM/hqdefault.jpg"
-    },
-    {
-      "id": "Gcu66zIaPuA",
-      "title": "Michel Fugain quitte le Big Bazar en 1976. Que devient la troupe ?",
-      "published": "2026-12-23",
-      "summary": "En 1972, Michel Fugain fonde le Big Bazar. Chaque soir, il touche le même cachet qu’un technicien. Au printemps 1976, la troupe remplit encore l’Olympia. En septembre, Michel Fugain s’en va. Pourquoi partir en plein…",
-      "url": "https://www.youtube.com/watch?v=Gcu66zIaPuA",
-      "thumb_max": "https://i.ytimg.com/vi/Gcu66zIaPuA/maxresdefault.jpg",
-      "thumb_hq": "https://i.ytimg.com/vi/Gcu66zIaPuA/hqdefault.jpg"
     }
   ],
   "cycle": [
@@ -75,6 +84,15 @@
     }
   ],
   "channel": [
+    {
+      "id": "SuR3dgcw4Ig",
+      "title": "En 1976, Les Charlots quittent leur producteur. Que sont devenus les 5 ?",
+      "published": "2026-12-27",
+      "summary": "En cinq ans, Les Charlots ont vendu plus de 31 millions de billets de cinéma en France. Puis, en 1976, ils quittent leur producteur Christian Fechner. Que s’est-il vraiment passé dans ce bureau, et que sont devenus…",
+      "url": "https://www.youtube.com/watch?v=SuR3dgcw4Ig",
+      "thumb_max": "https://i.ytimg.com/vi/SuR3dgcw4Ig/maxresdefault.jpg",
+      "thumb_hq": "https://i.ytimg.com/vi/SuR3dgcw4Ig/hqdefault.jpg"
+    },
     {
       "id": "Gcu66zIaPuA",
       "title": "Michel Fugain quitte le Big Bazar en 1976. Que devient la troupe ?",

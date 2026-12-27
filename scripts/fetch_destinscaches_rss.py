@@ -69,14 +69,17 @@ def fetch_feed(url: str) -> list[dict]:
     return items
 
 def main() -> None:
+    dossiers = sorted(fetch_feed(FEEDS["series"]), key=lambda x: x["published"], reverse=True)
+    cycle = sorted(fetch_feed(FEEDS["cycle"]), key=lambda x: x["published"], reverse=True)
+    channel = sorted(fetch_feed(FEEDS["channel"]), key=lambda x: x["published"], reverse=True)
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "channel_id": "UCmTvxlHy9bHdKs8RKVGSavQ",
         "handle": "@DestinsCachesDocs",
         "rss": FEEDS,
-        "dossiers": fetch_feed(FEEDS["series"]),
-        "cycle": fetch_feed(FEEDS["cycle"]),
-        "channel": fetch_feed(FEEDS["channel"]),
+        "dossiers": dossiers,
+        "cycle": cycle,
+        "channel": channel,
     }
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

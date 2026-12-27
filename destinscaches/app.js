@@ -56,7 +56,7 @@
 
       dossierCount.textContent = `${String(total).padStart(2, '0')} DOSSIERS · FLUX YOUTUBE RSS`;
       if (dossiers[0]) {
-        const shortTitle = dossiers[0].title.split(':')[0].trim();
+        const shortTitle = dossiers[0].title.split(/[:.]/)[0].trim();
         heroLatest.textContent = `N°${String(total).padStart(2, '0')} · ${shortTitle.toUpperCase()}`;
       }
 
