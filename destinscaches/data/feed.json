@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:40:47Z",
+  "updated_at": "2026-12-30T23:16:56Z",
   "channel_id": "UCmTvxlHy9bHdKs8RKVGSavQ",
   "handle": "@DestinsCachesDocs",
   "rss": {
@@ -8,6 +8,15 @@
     "channel": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmTvxlHy9bHdKs8RKVGSavQ"
   },
   "dossiers": [
+    {
+      "id": "7NXjcFGOizE",
+      "title": "La Danse des canards : comment une face B a fait danser l’Europe",
+      "published": "2026-12-30",
+      "summary": "Les gestes de « La Danse des canards », vous pourriez sans doute les refaire les yeux fermés. Mais la première personne qui vous les a montrés, vous la revoyez ? En 1981, il suffit d’entendre J.J. Lionel à la radio…",
+      "url": "https://www.youtube.com/watch?v=7NXjcFGOizE",
+      "thumb_max": "https://i.ytimg.com/vi/7NXjcFGOizE/maxresdefault.jpg",
+      "thumb_hq": "https://i.ytimg.com/vi/7NXjcFGOizE/hqdefault.jpg"
+    },
     {
       "id": "SuR3dgcw4Ig",
       "title": "En 1976, Les Charlots quittent leur producteur. Que sont devenus les 5 ?",
@@ -84,6 +93,15 @@
     }
   ],
   "channel": [
+    {
+      "id": "7NXjcFGOizE",
+      "title": "La Danse des canards : comment une face B a fait danser l’Europe",
+      "published": "2026-12-30",
+      "summary": "Les gestes de « La Danse des canards », vous pourriez sans doute les refaire les yeux fermés. Mais la première personne qui vous les a montrés, vous la revoyez ? En 1981, il suffit d’entendre J.J. Lionel à la radio…",
+      "url": "https://www.youtube.com/watch?v=7NXjcFGOizE",
+      "thumb_max": "https://i.ytimg.com/vi/7NXjcFGOizE/maxresdefault.jpg",
+      "thumb_hq": "https://i.ytimg.com/vi/7NXjcFGOizE/hqdefault.jpg"
+    },
     {
       "id": "SuR3dgcw4Ig",
       "title": "En 1976, Les Charlots quittent leur producteur. Que sont devenus les 5 ?",
